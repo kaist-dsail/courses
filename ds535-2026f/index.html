@@ -481,6 +481,7 @@
   <section id="project">
     <div class="titlerow">
       <h2>Project</h2>
+      <a class="titlelink" id="link-finaleval" target="_blank" rel="noopener noreferrer">Final Presentation Evaluation<span class="arrow">&#8599;</span></a>
       <span class="linkset">
         <span class="titlelabel">Discussion Session Schedule</span>
         <a class="titlelink" id="link-disc-proposal" target="_blank" rel="noopener noreferrer">After Proposal Report<span class="arrow">&#8599;</span></a>
@@ -669,6 +670,7 @@
     { title: 'Project team sign-up',      desc: 'Join a team, or see which teams still have room',                                          url: 'https://script.google.com/macros/s/AKfycbwlv9Tr56XmKQ_Us81mdYKqxwVQ_uG0K1MAe4z8rVRM76YLJOopjrBnHk9nkQrv3y-yvg/exec' },
     { title: 'Discussion session (after proposal)', desc: 'Discussion schedule for the weeks after the proposal report',  url: 'https://docs.google.com/spreadsheets/d/1U7qyrzauo2HXSmM9eXBljgXBjA4nF5cKAAxxqtIzubw/edit?gid=0#gid=0' },
     { title: 'Discussion session (after progress)', desc: 'Discussion schedule for the weeks after the progress report',  url: 'https://docs.google.com/spreadsheets/d/1wtJ3S1Cc517SCDHK-5i3Mm32---ABAr2n0DWhbhhSP0/edit?usp=sharing' },
+    { title: 'Final presentation evaluation', desc: 'Peer evaluation for the final project presentations',             url: 'https://docs.google.com/forms/d/e/1FAIpQLSfl5fwvA8AsuxYYyb0oiRYn_8S5j-4wwNz8G5GkjfWqOpR-lg/viewform' },
     { title: 'Report template',           desc: 'ICML 2025 LaTeX template on Overleaf',                            url: 'https://www.overleaf.com/latex/templates/icml2025-template/dhxrkcgkvnkt' },
     { title: 'Live class',                desc: 'Zoom room for presentation weeks',                                url: 'https://kaist.zoom.us/my/cypark' },
     { title: 'KLMS',                      desc: 'Lecture videos, course materials and the class board',        url: 'https://klms.kaist.ac.kr/' },
@@ -682,7 +684,7 @@
   var SHEET_NAME = 'Sheet1';
 
   /* Bump this whenever you change anything on the page. */
-  var LAST_UPDATED = '2026-10-22';
+  var LAST_UPDATED = '2026-12-07';
 
   var YEAR = 2026;
 
@@ -816,7 +818,8 @@
       ['link-template', 'Report template'],
       ['link-team', 'Project team sign-up'],
       ['link-disc-proposal', 'Discussion session (after proposal)'],
-      ['link-disc-progress', 'Discussion session (after progress)']
+      ['link-disc-progress', 'Discussion session (after progress)'],
+      ['link-finaleval', 'Final presentation evaluation']
     ];
     pairs.forEach(function (p) {
       var node = document.getElementById(p[0]);
